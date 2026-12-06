@@ -1,4 +1,4 @@
-# TAWIR (v3.1.1)
+# TAWIR 
 
 A Conversational Agent for Pangasinan Language Preservation.
 
